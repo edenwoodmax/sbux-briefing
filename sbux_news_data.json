@@ -1,6 +1,151 @@
 {
-  "lastUpdated": "2026-10-02",
+  "lastUpdated": "2026-10-05",
   "days": [
+    {
+      "date": "2026-10-05",
+      "label": "10/05",
+      "items": [
+        {
+          "id": "20261005-1",
+          "market": "🇨🇳 中國市場",
+          "source": "Seoul Economic Daily / SCMP",
+          "pubDate": "2026-10-05",
+          "impact": "high",
+          "impactLabel": "🔥 高衝擊",
+          "impactAreas": [
+            "ESG 風險",
+            "供應鏈管理",
+            "APAC 策略"
+          ],
+          "headline": "星巴克烏魯木齊兩家新店引發美國議員與維吾爾團體批評，中方外交部回擊「謊言」",
+          "summary": "星巴克在新疆烏魯木齊開設大巴扎旗艦店與機場店，美國眾議員 Moolenaar 於 10/2 要求立即關閉；世界維吾爾大會批評公司「再度迴避人權問題」。中國外交部發言人 10/4 駁斥相關指控，爭議持續升溫。",
+          "whyMatters": "地緣政治與人權爭議會直接推高星巴克全球供應商的合規審查強度，包含《維吾爾強迫勞動預防法》下的原料與包材溯源要求。若美中輿論惡化，中國區（約 8,000 家門市）採購與跨境供應安排也可能受影響。",
+          "potentialImpact": [
+            "盤點供應鏈是否涉及新疆原料（棉、番茄、糖、包材）並備妥溯源文件",
+            "預先與星巴克採購/合規窗口確認最新供應商行為準則與稽核要求",
+            "評估中國區訂單若受輿論或政策衝擊的情境，分散市場與客戶集中度"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/international/2026/10/05/starbucks-faces-backlash-over-new-stores-in-chinas-xinjiang"
+            },
+            {
+              "label": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3369689/china-lashes-out-xinjiang-lie-after-us-lawmaker-urges-starbucks-close-new-stores"
+            }
+          ]
+        },
+        {
+          "id": "20261005-2",
+          "market": "🇯🇵 日本市場",
+          "source": "Starbucks Japan 官方新聞稿",
+          "pubDate": "2026-10-01",
+          "impact": "medium",
+          "impactLabel": "⚠️ 中衝擊",
+          "impactAreas": [
+            "採購量預測",
+            "包裝創新",
+            "APAC 策略"
+          ],
+          "headline": "日本星巴克攜手雀巢日本推出 Dolce Gusto Neo 膠囊「Pike Place Roast」，10/22 起於東京、大阪、福岡辦體驗活動",
+          "summary": "星巴克與雀巢日本合作，推出適用 Nescafé Dolce Gusto Neo 咖啡機的 Pike Place Roast 膠囊，並自 10/22 起依序在東京、大阪、福岡舉辦「在家喝星巴克」體驗活動。",
+          "whyMatters": "家用膠囊屬於零售通路（CPG）模式，由雀巢主導生產與包裝，與門市體系的採購結構不同。這為咖啡豆、膠囊材料與包裝供應商帶來新的需求來源，也顯示日本市場事業模式持續多元化。",
+          "potentialImpact": [
+            "評估是否能進入雀巢供應體系（膠囊材料、鋁箔、紙箱與印刷）",
+            "關注活動後的銷售表現，作為日本零售通路採購量預測參考",
+            "確認咖啡豆規格與認證（C.A.F.E. Practices）能否沿用於膠囊產品"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Starbucks Japan 新聞稿",
+              "url": "https://stories.starbucks.co.jp/press/2026/pr-20261001/"
+            }
+          ]
+        },
+        {
+          "id": "20261005-3",
+          "market": "🇺🇸 美國市場",
+          "source": "Hoodline",
+          "pubDate": "2026-10-02",
+          "impact": "medium",
+          "impactLabel": "⚠️ 中衝擊",
+          "impactAreas": [
+            "品牌策略",
+            "成本結構",
+            "消費者行為"
+          ],
+          "headline": "費城市議會一致通過決議，支持全國抵制星巴克直到勞資合約達成",
+          "summary": "費城市議會 10/2 一致通過象徵性決議，聲援抵制星巴克並承諾在合約達成前不使用市府支出，為繼聖路易後第二個正式支持工會的城市。工會要求起薪 17 美元，星巴克目前為 15.25–16 美元。",
+          "whyMatters": "勞資僵局拉長並疊加北美約 250 家門市關閉，可能壓抑北美客流與同店銷售，進而影響原料與包材訂單量。對供應商而言，北美需求的不確定性提高，成本結構（人事成本）也可能壓縮星巴克的採購議價空間。",
+          "potentialImpact": [
+            "下調或保守規劃北美 Q1 FY27 的訂單預測並保留彈性產能",
+            "關注星巴克降本需求，預先準備價格或規格優化提案",
+            "追蹤罷工或抵制擴大對旺季（Red Cup 檔期）備貨的影響"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Hoodline",
+              "url": "https://hoodline.com/2026/10/philadelphia-council-votes-unanimously-to-boycott-starbucks-over-stalled-contract"
+            }
+          ]
+        },
+        {
+          "id": "20261005-4",
+          "market": "🇯🇵 日本市場",
+          "source": "SoraNews24",
+          "pubDate": "2026-09-30",
+          "impact": "low",
+          "impactLabel": "ℹ️ 低衝擊",
+          "impactAreas": [
+            "飲品趨勢",
+            "品牌策略",
+            "原料需求"
+          ],
+          "headline": "日本星巴克 × 寶可夢聯名 9/30 開賣，皮卡丘蜂蜜奶油拿鐵限定 9 天至 10/8",
+          "summary": "日本星巴克推出 Pokémon 聯名，主打自 700 多款咖啡師創意配方中選出的皮卡丘蜂蜜奶油拿鐵（690 日圓），期間限定至 10/8，並贈送限定貼紙與聯名禮品卡。",
+          "whyMatters": "短檔期高話題聯名會集中拉動蜂蜜、焦糖、鮮奶油與包材的短期用量，考驗供應商的彈性交期與備貨能力。",
+          "potentialImpact": [
+            "確認聯名檔期結束後的剩餘庫存與包材處理安排",
+            "針對短期限定品建立快速補貨與小批量生產流程",
+            "蒐集日本聯名品用量資料，作為下一檔期備貨依據"
+          ],
+          "sourceLinks": [
+            {
+              "label": "SoraNews24",
+              "url": "https://soranews24.com/2026/09/30/starbucks-japan-releases-new-pikachu-honey-cream-latte-into-the-wild-for-new-pokemon-collaboration/"
+            }
+          ]
+        },
+        {
+          "id": "20261005-5",
+          "market": "🌍 全球",
+          "source": "About Starbucks",
+          "pubDate": "2026-10-02",
+          "impact": "low",
+          "impactLabel": "ℹ️ 低衝擊",
+          "impactAreas": [
+            "飲品趨勢",
+            "原料需求",
+            "品牌策略"
+          ],
+          "headline": "星巴克發布「Happy birthday, PSL」，以 23 個趣聞慶祝南瓜香料拿鐵誕生",
+          "summary": "星巴克官方於 10/2 發布南瓜香料拿鐵（PSL）歷史趣聞專文，延續秋季季節性菜單行銷，搭配本季新品如 Aerocano 與 Halloween 系列（Black Cat Frappuccino 10/22）。",
+          "whyMatters": "秋季季節性飲品是 Q1 FY27 的重要需求高峰，南瓜、香料、乳製品與杯材的需求集中於 10–12 月，檔期行銷強度可作為備貨判斷依據。",
+          "potentialImpact": [
+            "確認秋冬旺季的香料、糖漿與乳製品安全庫存",
+            "與星巴克確認 Halloween 與聖誕檔期的包材交期",
+            "留意季節性品項銷售回饋以調整滾動預測"
+          ],
+          "sourceLinks": [
+            {
+              "label": "About Starbucks",
+              "url": "https://about.starbucks.com/stories/2026/happy-birthday-psl/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-10-02",
       "label": "10/02",
@@ -491,132 +636,6 @@
             {
               "label": "Starbucks Japan（Pumpkin Chicino）",
               "url": "https://stories.starbucks.co.jp/press/2026/0928-02soup/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "label": "09/28",
-      "items": [
-        {
-          "id": "20260928-1",
-          "market": "🇺🇸 美國市場",
-          "source": "三立新聞網／Yahoo 新聞、Starbucks Everywhere、About Starbucks",
-          "pubDate": "2026-09-25",
-          "impact": "high",
-          "impactLabel": "🔥 高衝擊",
-          "impactAreas": [
-            "成本結構",
-            "門市擴張",
-            "採購量預測"
-          ],
-          "headline": "北美 250 家關店已於 9/26 執行完畢，星巴克同步鎖定 2028 年前削減約 20 億美元成本、9/30 前完成 1,500 家門市翻新",
-          "summary": "第三方門市追蹤網站彙整顯示，北美約 250 家門市多數已於 9 月 26 日（週六）正式關閉，涵蓋美國與加拿大多州／省，名單中不少是 2024–2026 年才開幕的新店。外媒與台媒報導指出，執行長 Niccol 目標在 2028 年前削減約 20 億美元成本，本輪關店重組費用約 3 億美元（含 2 億美元現金支出與 1 億美元資產減損），同時公司仍計畫於 FY26 結束（9/30）前完成 1,500 家門市翻新。",
-          "whyMatters": "關店已從「宣布」進入「執行完成」階段，受影響門市的配送、設備與耗材訂單即刻歸零；而 20 億美元的降本目標意味著未來兩年採購端將面臨持續的議價與規格整併壓力。另一方面，1,500 家翻新工程與「Green Apron Service」標準，對裝修、家具、設備供應商仍是明確的短期需求。",
-          "potentialImpact": [
-            "比對官方關店名單與自身配送點，確認 9/26 後的出貨、租賃設備回收與應收帳款處理，避免呆帳與滯留庫存",
-            "預期 FY27 降本談判將聚焦單價與 SKU 精簡，建議提前準備成本拆解、量價方案與替代規格，以爭取保留份額",
-            "新店開幕中也出現短期即關閉的案例，門市建置類供應商應重新評估北美新店專案的回收週期與付款條件"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Yahoo 新聞（三立）：星巴克關 250 家店、2028 前砍 20 億美元支出",
-              "url": "https://tw.news.yahoo.com/%E6%98%9F%E5%B7%B4%E5%85%8B%E5%A4%A7%E6%8F%AE%E5%88%80-%E5%AE%A3%E5%B8%83%E5%8C%97%E7%BE%8E-%E9%97%9C250%E5%AE%B6%E5%BA%97-%E5%96%8A2028%E5%89%8D%E7%A0%8D636%E5%84%84%E6%94%AF%E5%87%BA-132500385.html"
-            },
-            {
-              "label": "Starbucks Everywhere：2026 年 9 月關店名單",
-              "url": "https://starbuckseverywhere.net/StarbucksClosures_Sep2026.htm"
-            },
-            {
-              "label": "About Starbucks：COO Mike Grams 致夥伴信",
-              "url": "https://about.starbucks.com/press/2026/creating-coffeehouses-customers-love-and-partners-are-proud-of/"
-            }
-          ]
-        },
-        {
-          "id": "20260928-2",
-          "market": "🌍 全球",
-          "source": "Reuters（Business Recorder 轉載）、Perfect Daily Grind",
-          "pubDate": "2026-09-25",
-          "impact": "high",
-          "impactLabel": "🔥 高衝擊",
-          "impactAreas": [
-            "原料需求",
-            "成本結構",
-            "供應鏈管理"
-          ],
-          "headline": "阿拉比卡咖啡期貨跌至三個月低點，巴西 Conab 上修 2026/27 產量至歷史新高",
-          "summary": "ICE 阿拉比卡期貨 9/23 跌至每磅約 2.71 美元的三個月低點，羅布斯塔亦跌至三個半月低點，主因巴西與越南作物前景改善。巴西 Conab 9 月下旬將 2026/27 產量上修至 6,760 萬袋、創歷史紀錄；StoneX 預估 2026 年全球咖啡市場將轉為約 1,000 萬袋供給過剩。不過交易所認證庫存仍處於低檔，且 El Niño 可能影響巴西開花期，價格波動風險仍在。",
-          "whyMatters": "生豆價格走弱是星巴克毛利的重要順風，也可能讓星巴克在 FY27 合約中爭取更低的固定價或調整「待定價」（price-to-be-fixed）部位。對生豆貿易商、烘焙與 RTD 合作夥伴而言，採購方議價力上升；對包材、乳品等非咖啡供應商，星巴克的成本壓力可能從咖啡轉移到其他品項。",
-          "potentialImpact": [
-            "生豆與咖啡萃取物供應商應預期 Q4／FY27 報價遭要求反映期貨跌幅，建議預先規劃避險與分段定價方案",
-            "低檔認證庫存與 El Niño 風險並存，可主動提出長約鎖價或彈性交期組合，強化「供應穩定性」的價值主張",
-            "非咖啡品項（杯材、乳品、糖漿）供應商需留意：咖啡成本下降後，降本目標可能轉向其他品類"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Reuters via Business Recorder：Arabica coffee sets three-month low",
-              "url": "https://www.brecorder.com/news/40440897/arabica-coffee-sets-three-month-low-sugar-and-cocoa-also-fall"
-            },
-            {
-              "label": "Perfect Daily Grind：Coffee News Recap 25 Sep 2026",
-              "url": "https://perfectdailygrind.com/2026/09/coffee-news-recap-25-september-2026/"
-            }
-          ]
-        },
-        {
-          "id": "20260928-3",
-          "market": "🌏 APAC",
-          "source": "Việt Nam News",
-          "pubDate": "2026-09-24",
-          "impact": "medium",
-          "impactLabel": "⚠️ 中衝擊",
-          "impactAreas": [
-            "APAC 策略",
-            "零售競爭",
-            "採購關係"
-          ],
-          "headline": "Jollibee 出售 Highlands Coffee 11% 股權，越南 VTI 重掌控股權並推進 2027 年 IPO",
-          "summary": "菲律賓 Jollibee 9/23 宣布以約 8,900 萬美元出售越南 Highlands Coffee 11% 股權給創辦人 David Thái 領導的 Viet Thai International（VTI），持股由 60% 降至 49%，VTI 升至 51% 取回控制權，交易隱含估值約 8 億美元。Highlands 門市已達約 1,062 家，計畫於 2027 年第一季完成 3–4 億美元 IPO。據公開資料，VTI 同時是星巴克越南的授權營運商。",
-          "whyMatters": "Highlands 是越南最大本土咖啡連鎖，控股權回到同時經營星巴克越南的 VTI 手中，可能影響該集團在越南的資本配置與展店優先順序。對在東南亞供應星巴克授權市場的廠商而言，授權商的集團資源與採購整合方向值得追蹤。",
-          "potentialImpact": [
-            "供應星巴克越南的廠商，可留意 VTI 旗下品牌是否整合物流、倉儲或共同採購，爭取跨品牌供應機會",
-            "Highlands IPO 前可能加速展店，越南咖啡連鎖競爭升溫，星巴克越南的促銷與新品節奏可能隨之調整",
-            "持續觀察 APAC 授權／合資模式的變化（中國博裕、日本出售股權評估、越南 VTI），調整區域業務布局"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Việt Nam News：Highlands Coffee founder spends over $88 million to buy back stake",
-              "url": "https://vietnamnews.vn/economy/1800450/highlands-coffee-founder-spends-over-88-million-to-buy-back-stake.html"
-            }
-          ]
-        },
-        {
-          "id": "20260928-4",
-          "market": "🌍 全球",
-          "source": "Perfect Daily Grind（產業週報）",
-          "pubDate": "2026-09-25",
-          "impact": "low",
-          "impactLabel": "ℹ️ 低衝擊",
-          "impactAreas": [
-            "供應鏈技術",
-            "原料需求",
-            "零售競爭"
-          ],
-          "headline": "咖啡上游產能擴張：Kerry 賓州新萃取廠、Swiss Water 低咖啡因產能增 15%，英國 Greggs 門市數超越 Costa",
-          "summary": "產業週報整理本週動態：Kerry 將在美國賓州開設新的咖啡萃取設施、擴充萃取產能；Swiss Water 宣布投資擴產，產量預計提升 15%，2027 年 7 月商轉；英國 Greggs 以 2,737 家門市小幅超越 Costa，反映平價與非傳統咖啡通路崛起。",
-          "whyMatters": "萃取與低咖啡因加工產能擴增，將提高 RTD 與即溶產品的供應選擇與議價空間；平價通路搶占咖啡消費，則可能促使星巴克在價值感與菜單上持續調整，連動原料與包材需求結構。",
-          "potentialImpact": [
-            "RTD／濃縮液相關供應商應評估新產能進場帶來的價格競爭，強化品質一致性與認證優勢",
-            "低咖啡因與功能性飲品需求上升，可提前準備相關原料規格與樣品提案",
-            "關注歐美平價咖啡通路成長，評估星巴克可能推出的價值型產品對成本與規格的要求"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Perfect Daily Grind：Coffee News Recap 25 Sep 2026",
-              "url": "https://perfectdailygrind.com/2026/09/coffee-news-recap-25-september-2026/"
             }
           ]
         }
