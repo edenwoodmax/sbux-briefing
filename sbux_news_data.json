@@ -1,6 +1,124 @@
 {
-  "lastUpdated": "2026-10-05",
+  "lastUpdated": "2026-10-06",
   "days": [
+    {
+      "date": "2026-10-06",
+      "label": "10/06",
+      "items": [
+        {
+          "id": "20261006-1",
+          "market": "🇨🇳 中國市場",
+          "source": "CNBC / Inside Retail Asia",
+          "pubDate": "2026-10-06",
+          "impact": "high",
+          "impactLabel": "🔥 高衝擊",
+          "impactAreas": [
+            "ESG 風險",
+            "供應鏈管理",
+            "APAC 策略"
+          ],
+          "headline": "CNBC：星巴克進軍新疆是「經過計算的地緣政治風險」，強迫勞動與出口貿易疑慮升溫",
+          "summary": "CNBC《The China Connection》專文分析星巴克在新疆開設首批門市的決策，指出此舉在中美關係與強迫勞動議題上帶有高度地緣政治風險；Inside Retail Asia 亦報導星巴克持續擴張中國門店並面臨新疆進駐的反彈。",
+          "whyMatters": "新疆相關的強迫勞動疑慮可能牽動美國《維吾爾強迫勞動預防法》等貿易合規審查，並延伸至星巴克對供應商的盡職調查要求。供應商若在中國有生產、包材或原料來源，需預期更嚴格的溯源與稽核。",
+          "potentialImpact": [
+            "提前盤點中國供應鏈（含二、三級供應商）的原料與包材來源，準備可供稽核的溯源文件",
+            "預期星巴克可能強化供應商行為準則與合規聲明要求，及早與採購窗口確認新增文件需求",
+            "評估中國業務曝險集中度，並準備因輿論或監管壓力導致訂單調整的應變計畫"
+          ],
+          "sourceLinks": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/10/06/starbucks-luckin-china-xinjiang-forced-labour-export-trade-.html"
+            },
+            {
+              "label": "Inside Retail Asia",
+              "url": "https://insideretail.asia/2026/10/05/starbucks-expands-in-china-faces-backlash-over-xinjiang-entry/"
+            }
+          ]
+        },
+        {
+          "id": "20261006-2",
+          "market": "🇺🇸 美國市場",
+          "source": "Insurance Journal",
+          "pubDate": "2026-10-06",
+          "impact": "medium",
+          "impactLabel": "⚠️ 中衝擊",
+          "impactAreas": [
+            "成本結構",
+            "原料需求",
+            "品牌策略"
+          ],
+          "headline": "星巴克因蛋白飲品「無糖」標示遭集體訴訟",
+          "summary": "消費者於 10/2 向西雅圖聯邦地方法院提起集體訴訟，指星巴克八款標示「Sugar-Free」的蛋白飲品（香草/焦糖蛋白拿鐵與蛋白抹茶，含冰飲版）每份實際含 13–21 克來自乳糖的糖，違反聯邦法規與州消費者保護法。",
+          "whyMatters": "蛋白飲品是星巴克近期主推品類，訴訟可能迫使配方或標示調整，進而影響乳製品、蛋白粉與糖漿等原料的規格與採購量。供應商需關注客戶對成分與標示合規文件的新要求。",
+          "potentialImpact": [
+            "若供應蛋白粉、乳製品或糖漿，準備完整的成分與營養分析資料以因應標示審查",
+            "與客戶確認是否有配方調整（如低乳糖或改標示）的計畫並預留產能彈性",
+            "留意蛋白飲品推廣節奏可能放緩，重新檢視相關原料的需求預測"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Insurance Journal",
+              "url": "https://www.insurancejournal.com/news/national/2026/10/06/888009.htm"
+            }
+          ]
+        },
+        {
+          "id": "20261006-3",
+          "market": "🇹🇼 台灣市場",
+          "source": "Marie Claire Taiwan",
+          "pubDate": "2026-10-06",
+          "impact": "low",
+          "impactLabel": "ℹ️ 低衝擊",
+          "impactAreas": [
+            "包裝創新",
+            "飲品趨勢",
+            "消費者行為"
+          ],
+          "headline": "台灣星巴克萬聖節 10/7 開賣：黑貓靈樂團系列與 STANLEY 聯名杯，躲貓貓藍莓星冰樂 10/21 登場",
+          "summary": "台灣星巴克 10/7 推出「黑貓靈樂團」系列，含變色貓眼杯、夜光 TOGO 冷杯、STANLEY 聯名杯、針織背心托特包等周邊；藍莓醬搭配可可碎片的「躲貓貓藍莓星冰樂」10/21 上市，中杯 NT$170 起。",
+          "whyMatters": "限定周邊與季節飲品帶動杯具、包材、特殊塗層與藍莓醬、可可原料的短期集中需求。這類檔期對交期與品質穩定度要求高。",
+          "potentialImpact": [
+            "確認節慶檔期的杯具、貼紙與包材備貨與交期，避免檔期中斷貨",
+            "若供應藍莓醬或可可相關原料，評估 10/21 上市後的追加訂單",
+            "特殊工藝（變色、夜光）品項需提前完成品質驗證"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Marie Claire Taiwan",
+              "url": "https://www.marieclaire.com.tw/lifestyle/whats-hot/96314"
+            }
+          ]
+        },
+        {
+          "id": "20261006-4",
+          "market": "🇺🇸 美國市場",
+          "source": "Starbucks Stories",
+          "pubDate": "2026-10-05",
+          "impact": "low",
+          "impactLabel": "ℹ️ 低衝擊",
+          "impactAreas": [
+            "包裝創新",
+            "品牌策略",
+            "採購量預測"
+          ],
+          "headline": "星巴克公布 2026 節慶周邊：11/5 起陸續上市，Winter Wonderland 11/17 登場",
+          "summary": "官方於 10/5 公布節慶周邊系列，含 Holiday Village（Pike Place 版）、Bearista、Winter Wonderland、Peppermint Mocha 系列與禮品卡，涵蓋陶瓷杯、玻璃冷杯、手把隨行杯、濃縮咖啡杯與炫彩水瓶；經典 Bearista 玻璃冷杯將回歸，時間待公布。",
+          "whyMatters": "節慶周邊為年底最大的周邊與包材出貨檔期，品類涵蓋陶瓷、玻璃與不鏽鋼，直接對應供應商的訂單與產能規劃。補貨與回歸款時程尚未公布，需求仍有不確定性。",
+          "potentialImpact": [
+            "對照既有訂單確認 11/5 與 11/17 兩個上市節點的出貨進度",
+            "針對回歸款（Bearista 玻璃冷杯）預留彈性產能，等待客戶通知",
+            "關注年底物流旺季運力，提前鎖定倉儲與運輸"
+          ],
+          "sourceLinks": [
+            {
+              "label": "Starbucks Stories",
+              "url": "https://about.starbucks.com/stories/2026/starbucks-2026-holiday-merchandise-begins-to-arrive-nov-5-heres-whats-coming/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-10-05",
       "label": "10/05",
@@ -510,132 +628,6 @@
             {
               "label": "UP TO DATE",
               "url": "https://uptodate.tokyo/starbucks-x-pokemon/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "label": "09/29",
-      "items": [
-        {
-          "id": "20260929-1",
-          "market": "🇯🇵 日本市場",
-          "source": "Seoul Economic Daily / Reuters 報導",
-          "pubDate": "2026-09-29",
-          "impact": "high",
-          "impactLabel": "🔥 高衝擊",
-          "impactAreas": [
-            "採購架構",
-            "APAC 策略",
-            "組織重組"
-          ],
-          "headline": "星巴克評估出售日本事業多數股權，估值約 30 億美元，為美國轉型籌資",
-          "summary": "多家媒體報導星巴克正評估出售日本子公司多數股權，估值約 30 億美元，並已就此向監管機關提交文件。此舉與「Back to Starbucks」轉型、2028 年前每年削減約 20 億美元成本及轉向輕資產授權模式的方向一致，目前尚未公布買家與時程。",
-          "whyMatters": "日本是星巴克在亞太最成熟的市場之一，股權與營運控制權若易主，現行採購政策、供應商名單與合約條款可能被重新檢視。授權/合資模式下，採購決策權可能更多轉移至當地夥伴。",
-          "potentialImpact": [
-            "盤點日本市場現有合約，確認控制權變更（change-of-control）、獨家與價格條款",
-            "與日本採購窗口保持溝通，掌握可能的採購政策或供應商重整時程",
-            "評估新股東主導下議價壓力上升與訂單量變動的情境，預作備案"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Seoul Economic Daily（9/29）",
-              "url": "https://en.sedaily.com/international/2026/09/29/starbucks-weighs-japan-stake-sale-to-fund-us-turnaround"
-            },
-            {
-              "label": "Seoul Economic Daily（9/28）",
-              "url": "https://en.sedaily.com/international/2026/09/28/starbucks-weighs-sale-of-japan-unit-closes-250-north"
-            }
-          ]
-        },
-        {
-          "id": "20260929-2",
-          "market": "🇺🇸 美國市場",
-          "source": "SEC 8-K（Starbucks）",
-          "pubDate": "2026-09-22",
-          "impact": "high",
-          "impactLabel": "🔥 高衝擊",
-          "impactAreas": [
-            "財務表現",
-            "門市擴張",
-            "採購量預測"
-          ],
-          "headline": "8-K：董事會核准關閉約 250 家北美門市，重組費用約 3 億美元，全年淨新增門市預估由 600–650 家下修至約 440 家",
-          "summary": "星巴克於 9/22 提交 8-K，將關閉約 1%（逾 18,000 家北美門市中約 250 家）表現不佳門市，預計重組費用約 3 億美元（現金約 2 億、非現金約 1 億），多數於 2026 財年底前完成，並下修全年淨新增門市目標。",
-          "whyMatters": "門市總數成長放緩、北美局部收縮，直接影響咖啡豆、乳品、杯材、烘焙及設備的採購量預測，也可能引發庫存與退貨、設備回收等處理需求。",
-          "potentialImpact": [
-            "依關店名單調整北美區域的出貨與庫存計畫，避免過剩庫存",
-            "向採購窗口確認 FY27 需求預測是否更新，並檢視合約最低採購量條款",
-            "留意翻新（remodel）預算集中投入帶來的設備與裝修類新需求"
-          ],
-          "sourceLinks": [
-            {
-              "label": "SEC 8-K（2026-09-22）",
-              "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm"
-            },
-            {
-              "label": "Benzinga",
-              "url": "https://www.benzinga.com/markets/large-cap/26/09/61997944/starbucks-to-close-select-north-america-coffeehouses-cuts-store-outlook"
-            }
-          ]
-        },
-        {
-          "id": "20260929-3",
-          "market": "🇺🇸 美國市場 / 🇰🇷 韓國市場",
-          "source": "About Starbucks",
-          "pubDate": "2026-09-28",
-          "impact": "medium",
-          "impactLabel": "⚠️ 中衝擊",
-          "impactAreas": [
-            "飲品趨勢",
-            "原料需求",
-            "消費者行為"
-          ],
-          "headline": "星巴克 Aerocano 於 9/29 國家咖啡日登陸北美，源自韓國的氣泡化冰美式，另有焦糖版本加入核心菜單",
-          "summary": "Aerocano 以 Blonde 濃縮咖啡加冰，經蒸汽打氣形成綿密質地與瀑布視覺效果，今年稍早已在韓國推出，現擴展至北美門市，焦糖版本也將列入核心菜單。",
-          "whyMatters": "新品採用 Blonde 濃縮與焦糖糖漿，並依賴蒸汽設備及標準化操作，對咖啡豆烘焙規格、糖漿、杯蓋與吸管等相關耗材帶來增量需求；亞洲創新導入北美也顯示區域研發外溢趨勢。",
-          "potentialImpact": [
-            "確認 Blonde 烘焙豆與焦糖糖漿的供應能力，準備上市初期補貨高峰",
-            "評估杯蓋、冷飲杯與吸管等冰飲耗材的需求提升",
-            "關注此類「亞洲首發、全球複製」飲品，提早佈局跨區域供貨"
-          ],
-          "sourceLinks": [
-            {
-              "label": "About Starbucks（9/28）",
-              "url": "https://about.starbucks.com/stories/2026/what-is-the-starbucks-aerocano-meet-the-air-whipped-twist-on-the-iced-americano/"
-            }
-          ]
-        },
-        {
-          "id": "20260929-4",
-          "market": "🇯🇵 日本市場",
-          "source": "星巴克日本官方新聞稿",
-          "pubDate": "2026-09-28",
-          "impact": "low",
-          "impactLabel": "ℹ️ 低衝擊",
-          "impactAreas": [
-            "原料需求",
-            "品牌策略",
-            "採購關係"
-          ],
-          "headline": "日本星巴克 9/30 推出四款新 Baguette Sandwich 取代 Filone，並上市南瓜濃湯風味 Chicino",
-          "summary": "日本星巴克發布新聞稿，宣布以高含水量（約 85%）麵團製成的四款法棍三明治自 9/30 起取代原有 Filone，售價 510–660 日圓；同日另推出蓬鬆南瓜牛奶風味的 Chicino 飲品。",
-          "whyMatters": "食品線更換配方與產品線，代表麵團、麵粉、起司、火腿香腸、菇類與巧克力奶油等食材供應有調整機會，也顯示日本在秋季食品的在地化與換品節奏。",
-          "potentialImpact": [
-            "烘焙與食材供應商可確認是否已納入新配方的規格與供貨名單",
-            "檢視舊品項（Filone）下市後的庫存與退貨處理",
-            "掌握日本股權檢討期間食品線的採購變動風險"
-          ],
-          "sourceLinks": [
-            {
-              "label": "Starbucks Japan（Baguette Sandwich）",
-              "url": "https://stories.starbucks.co.jp/press/2026/0928-01/"
-            },
-            {
-              "label": "Starbucks Japan（Pumpkin Chicino）",
-              "url": "https://stories.starbucks.co.jp/press/2026/0928-02soup/"
             }
           ]
         }
